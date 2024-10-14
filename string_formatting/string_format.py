@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def print_formatted(number):
     # Calculate the width for formatting
     width = len(bin(number)) - 2
